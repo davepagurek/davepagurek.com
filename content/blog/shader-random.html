@@ -3,7 +3,7 @@
 	"title": "What's that shader random function doing?",
 	"category": "blog",
 	"date": "2026-12-04",
-	"excerpt": "What is a shader random function doing? Why does it work?",
+	"excerpt": "Have you been copy-and-pasting a snippet around for years without really understanding why it works? Me too! Let's figure it out!",
   "thumbnail": "%root%/content/images/2026/12/random-mid-mid.png",
   "og-image": "%root%/content/images/2026/12/random-mid-mid.png"
 }
@@ -144,7 +144,14 @@ Ok, so what does it actually do, and what are all those magic numbers?
 
 Rather than writing it as a formula, let's think of it as a pipeline so we can see how values get transformed at each step, and what we expect each value to be.
 
-<table style="max-width: 1000px">
+<style>
+  .pipeline-table img { max-width: 100%; }
+  @media (max-width: 700px) {
+    .pipeline-table img { max-width: 60px; }
+  }
+</style>
+
+<table class="pipeline-table" style="max-width: 1000px">
   <tr>
     <th>
       Step
